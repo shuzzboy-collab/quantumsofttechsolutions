@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /api/private/
+
+Sitemap: https://quantumsofttech.com/sitemap.xml
